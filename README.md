@@ -12,3 +12,5 @@ If you came here and there are no releases, it might be that I literally just st
 and... finally, speaking about the mod:
 
 He adds a Rot apocalypse to his (you) game, how cool is that? (Maybe absolutely nothi-
+
+...And don't ask me why I seem so happy! <3 (why? idk)
