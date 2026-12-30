@@ -14,3 +14,5 @@ and... finally, speaking about the mod:
 He adds a Rot apocalypse to his (you) game, how cool is that? (Maybe absolutely nothi-
 
 ...And don't ask me why I seem so happy! <3 (why? idk)
+
+And besides, I have absolutely no idea if posting this like this is a bad thing (I have absolutely no idea what I'm doing right...)
